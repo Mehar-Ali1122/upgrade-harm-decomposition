@@ -1,0 +1,6 @@
+upgrade,cancers,reliably_lost,reliably_gained,reliably_caught_by_both,reliably_missed_by_both
+DINO → DINOv2,1504,5,8,1193,66
+DINOv2 → DINOv3,1504,3,3,1176,70
+ResNet-50 → DINOv2,1504,10,4,1166,44
+BiomedCLIP → MONET,1504,5,10,1215,50
+MONET → DermLIP,1504,6,5,1190,51

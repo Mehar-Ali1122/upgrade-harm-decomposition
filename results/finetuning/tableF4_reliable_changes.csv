@@ -1,0 +1,5 @@
+cohort,model,cancers,reliably_lost,reliably_gained,missed_by_both,caught_by_both,unstable
+dermoscopic,frozen,1504,3,3,70,1176,252
+dermoscopic,fine-tuned,1504,0,0,50,1208,246
+BCN20000,frozen,746,1,1,4,574,166
+BCN20000,fine-tuned,746,0,0,16,594,136

@@ -1,0 +1,17 @@
+{
+ "recipe": "{\"batch\": 64, \"drop_path\": 0.1, \"epochs\": 8, \"grid\": [3e-05, 0.0001, 0.0003], \"layer_decay\": 0.75, \"models\": {\"DINOv2\": \"vit_base_patch14_dinov2.lvd142m\", \"DINOv3\": \"vit_base_patch16_dinov3.lvd1689m\"}, \"seed\": 2027, \"sizes\": {\"DINOv2\": 224, \"DINOv3\": 256}, \"store\": 288, \"warmup\": 0.1, \"weight_decay\": 0.05}",
+ "results": {
+  "dermoscopic|DINOv2|3e-05": 0.8895302013422819,
+  "dermoscopic|DINOv2|0.0001": 0.8865413870246085,
+  "dermoscopic|DINOv2|0.0003": 0.8789798657718121,
+  "dermoscopic|DINOv3|3e-05": 0.8445995525727069,
+  "dermoscopic|DINOv3|0.0001": 0.8800178970917225,
+  "dermoscopic|DINOv3|0.0003": 0.8951319910514541,
+  "BCN20000|DINOv2|3e-05": 0.8661730491102307,
+  "BCN20000|DINOv2|0.0001": 0.8674306734578382,
+  "BCN20000|DINOv2|0.0003": 0.8535339244167767,
+  "BCN20000|DINOv3|3e-05": 0.8156637112494497,
+  "BCN20000|DINOv3|0.0001": 0.8548387096774194,
+  "BCN20000|DINOv3|0.0003": 0.864129409545369
+ }
+}

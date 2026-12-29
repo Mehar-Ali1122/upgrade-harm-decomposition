@@ -1,0 +1,67 @@
+{
+  "title": "Upgrade or retraining noise? Why cancers are newly missed when a medical foundation model is replaced: code and results",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "description": "<p>Code, result tables, model scores and figures for a study of cancers that are newly missed when the foundation model behind a skin cancer classifier is replaced. The Upgrade Harm Decomposition divides them into retraining noise, reallocation between patients and change in sensitivity. The release contains three Google Colab notebooks (the main study on MILK10k and BCN20000, robustness checks, and the experiment with fully fine-tuned encoders), all result tables, the scores of 200 fine-tuned models, and the software environment. No clinical images are redistributed; see DATA.md for the official sources. Code is licensed MIT; tables, figures and model scores are licensed CC BY-NC 4.0.</p>",
+  "creators": [
+    {
+      "name": "Ali, Mehar",
+      "affiliation": "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan",
+      "orcid": "0009-0009-0564-7261"
+    },
+    {
+      "name": "Khan, Saira",
+      "affiliation": "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan",
+      "orcid": "0009-0008-0230-6173"
+    },
+    {
+      "name": "Khan, Muhammad Zain",
+      "affiliation": "Lahore University of Management Sciences (LUMS), Lahore, Pakistan",
+      "orcid": "0009-0007-6468-1385"
+    }
+  ],
+  "keywords": [
+    "foundation models",
+    "model updating",
+    "negative flips",
+    "reproducibility",
+    "skin cancer",
+    "dermoscopy",
+    "patient safety"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/ZFS38",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/2MG57",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.34970/648456",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1016/j.jid.2025.06.1594",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03387-w",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}

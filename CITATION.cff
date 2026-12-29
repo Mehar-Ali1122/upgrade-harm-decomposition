@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+type: software
+title: "Upgrade or retraining noise? Why cancers are newly missed when a medical foundation model is replaced: code and results"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/Mehar-Ali1122/upgrade-harm-decomposition"
+authors:
+  - family-names: Ali
+    given-names: Mehar
+    orcid: "https://orcid.org/0009-0009-0564-7261"
+    affiliation: "Riphah Institute of Systems Engineering (RISE), Riphah International University, Islamabad, Pakistan"
+  - family-names: Khan
+    given-names: Saira
+    orcid: "https://orcid.org/0009-0008-0230-6173"
+    affiliation: "Disease Diagnostic Section, Poultry Research Institute, Rawalpindi, Pakistan"
+  - family-names: Khan
+    given-names: Muhammad Zain
+    orcid: "https://orcid.org/0009-0007-6468-1385"
+    affiliation: "Lahore University of Management Sciences (LUMS), Lahore, Pakistan"
+abstract: >-
+  Code, result tables, model scores and figures for a study of cancers that are newly missed when the foundation model behind a skin cancer classifier is replaced. The Upgrade Harm Decomposition divides them into retraining noise, reallocation between patients and change in sensitivity.
+keywords:
+  - foundation models
+  - model updating
+  - negative flips
+  - reproducibility
+  - skin cancer
+  - dermoscopy
+  - patient safety

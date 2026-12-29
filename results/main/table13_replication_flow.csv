@@ -1,0 +1,7 @@
+step,remaining
+BCN20000 images with a public diagnosis (ISIC 2019),12413
+with an archive-wide lesion number,12413
+one consistent diagnosis per lesion,12413
+one image per lesion,3576
+lesion not in MILK10k,3576
+photograph not in MILK10k,3576

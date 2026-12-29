@@ -1,0 +1,55 @@
+{
+  "registration": "https://osf.io/2mg57",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "torch": "2.14.1+cu130",
+  "timm": "1.0.32",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "recipe": {
+    "sizes": {
+      "DINOv2": 224,
+      "DINOv3": 256
+    },
+    "store": 288,
+    "epochs": 8,
+    "batch": 64,
+    "layer_decay": 0.75,
+    "weight_decay": 0.05,
+    "drop_path": 0.1,
+    "warmup": 0.1,
+    "seed": 2027,
+    "grid": [
+      3e-05,
+      0.0001,
+      0.0003
+    ],
+    "models": {
+      "DINOv2": "vit_base_patch14_dinov2.lvd142m",
+      "DINOv3": "vit_base_patch16_dinov3.lvd1689m"
+    }
+  },
+  "learning_rates": {
+    "MILK10k | DINOv2": 3e-05,
+    "MILK10k | DINOv3": 0.0003,
+    "BCN20000 | DINOv2": 0.0001,
+    "BCN20000 | DINOv3": 0.0003
+  },
+  "pilot": {
+    "dermoscopic|DINOv2|3e-05": 0.8895302013422819,
+    "dermoscopic|DINOv2|0.0001": 0.8865413870246085,
+    "dermoscopic|DINOv2|0.0003": 0.8789798657718121,
+    "dermoscopic|DINOv3|3e-05": 0.8445995525727069,
+    "dermoscopic|DINOv3|0.0001": 0.8800178970917225,
+    "dermoscopic|DINOv3|0.0003": 0.8951319910514541,
+    "BCN20000|DINOv2|3e-05": 0.8661730491102307,
+    "BCN20000|DINOv2|0.0001": 0.8674306734578382,
+    "BCN20000|DINOv2|0.0003": 0.8535339244167767,
+    "BCN20000|DINOv3|3e-05": 0.8156637112494497,
+    "BCN20000|DINOv3|0.0001": 0.8548387096774194,
+    "BCN20000|DINOv3|0.0003": 0.864129409545369
+  },
+  "retrainings": 40,
+  "seed_only": 10
+}

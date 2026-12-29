@@ -1,0 +1,36 @@
+{
+  "status": "exploratory, designed after the registered results",
+  "registration": "https://osf.io/zfs38",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "seed": 2027,
+  "draws": 40,
+  "fractions": [
+    0.0625,
+    0.125,
+    0.25,
+    0.5
+  ],
+  "models_averaged": 10,
+  "split_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "neural_retrainings": 40,
+  "regularisation": {
+    "MILK10k | DINOv2": 0.003,
+    "MILK10k | DINOv3": 0.003,
+    "BCN20000 | DINOv2": 0.01,
+    "BCN20000 | DINOv3": 0.01
+  }
+}

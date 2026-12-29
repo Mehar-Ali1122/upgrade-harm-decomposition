@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+# datasets are never committed (see DATA.md)
+*.zip
+*.jpg
+*.jpeg
