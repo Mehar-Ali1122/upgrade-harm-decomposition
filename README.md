@@ -1,5 +1,7 @@
 # Upgrade or retraining noise? Why cancers are newly missed when a medical foundation model is replaced
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25747352.svg)](https://doi.org/10.5281/zenodo.25747352)
+
 Code, result tables, model scores and figures for the study of the same name.
 
 Mehar Ali, Saira Khan, Muhammad Zain Khan
@@ -82,7 +84,7 @@ Full run on Google Colab with a GPU (the reported runs used an NVIDIA A100). Run
 
 ## Citation
 
-Please cite the archived release (see [CITATION.cff](CITATION.cff)) and the datasets listed in [DATA.md](DATA.md).
+Please cite the archived release, https://doi.org/10.5281/zenodo.25747352 (see [CITATION.cff](CITATION.cff)), and the datasets listed in [DATA.md](DATA.md).
 
 ## Licence
 

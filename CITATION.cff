@@ -3,6 +3,7 @@ message: "If you use this code or these results, please cite them as below."
 type: software
 title: "Upgrade or retraining noise? Why cancers are newly missed when a medical foundation model is replaced: code and results"
 version: 1.0.0
+doi: 10.5281/zenodo.25747352
 date-released: 2026-12-29
 license: MIT
 repository-code: "https://github.com/Mehar-Ali1122/upgrade-harm-decomposition"
